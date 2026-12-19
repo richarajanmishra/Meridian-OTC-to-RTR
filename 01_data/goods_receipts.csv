@@ -1,0 +1,57 @@
+gr_id,gr_date,po_id,supplier_id,supplier_name,item_description,quantity_ordered,quantity_received,quantity_variance,unit_price,inspection_status,received_by
+GR-6001,2024-10-15,PO-3001,S025,Acme Packaging Solutions,Corrugated Boxes Pallet,49,49,0,522.71,Pending,Quality Control
+GR-6002,2024-10-10,PO-3002,S010,Grainger UK,Nitrile Gloves Box 100,27,27,0,13.38,Passed,Production Floor
+GR-6003,2024-10-06,PO-3003,S008,BOC Industrial Gases,Nitrogen Bulk Delivery,15,15,0,440.07,Passed,Production Floor
+GR-6004,2024-10-14,PO-3004,S022,Metalform Engineering,Turning Subcontract,47,47,0,1995.13,Passed,Quality Control
+GR-6005,2024-10-06,PO-3005,S020,Bristol Water,Monthly Water Supply,26,26,0,3683.79,Passed,Production Floor
+GR-6006,2024-10-07,PO-3006,S021,Cleanaway Environmental,Monthly Waste Collection,9,9,0,6100.55,Passed,Warehouse Team
+GR-6007,2024-10-07,PO-3007,S011,DHL Supply Chain UK,UK Next Day Delivery,30,30,0,79.32,Pending,Quality Control
+GR-6008,2024-10-15,PO-3008,S009,RS Components,Bearing Set 6205,17,17,0,31.7,Passed,Quality Control
+GR-6009,2024-10-17,PO-3011,S008,BOC Industrial Gases,Argon Cylinder Refill,31,31,0,101.82,Passed,Quality Control
+GR-6010,2024-10-20,PO-3012,S023,Precision Coatings Ltd,Chrome Plating Batch,50,50,0,2048.46,Passed,Production Floor
+GR-6011,2024-10-10,PO-3014,S019,National Grid Energy,Monthly Energy Supply,20,20,0,26061.15,Passed,Production Floor
+GR-6012,2024-10-15,PO-3015,S023,Precision Coatings Ltd,Anodising Batch,5,5,0,1649.33,Passed,Quality Control
+GR-6013,2024-10-12,PO-3016,S004,Sandvik Coromant,Drill Bit Set HSS,50,50,0,34.05,Passed,Warehouse Team
+GR-6014,2024-10-18,PO-3017,S019,National Grid Energy,Monthly Energy Supply,23,23,0,25458.43,Passed,Warehouse Team
+GR-6015,2024-10-12,PO-3018,S021,Cleanaway Environmental,Monthly Waste Collection,1,1,0,6048.73,Passed,Quality Control
+GR-6016,2024-10-17,PO-3019,S014,Deloitte LLP,Tax Compliance Review,41,41,0,11295.24,Passed,Quality Control
+GR-6017,2024-10-21,PO-3020,S014,Deloitte LLP,Tax Compliance Review,47,47,0,8891.35,Passed,Warehouse Team
+GR-6018,2024-10-13,PO-3021,S018,Renishaw Calibration,CMM Calibration Service,30,30,0,1896.92,Passed,Production Floor
+GR-6019,2024-10-16,PO-3022,S008,BOC Industrial Gases,Argon Cylinder Refill,18,18,0,113.49,Passed,Warehouse Team
+GR-6020,2024-10-20,PO-3023,S019,National Grid Energy,Monthly Energy Supply,22,22,0,18401.8,Passed,Production Floor
+GR-6021,2024-10-13,PO-3024,S016,Siemens Digital Industries,NX Annual Licence,23,23,0,7691.33,Passed,Quality Control
+GR-6022,2024-10-24,PO-3026,S014,Deloitte LLP,Tax Compliance Review,36,36,0,10428.07,Passed,Quality Control
+GR-6023,2024-10-23,PO-3028,S013,BDO LLP,Quarterly Audit Service,20,20,0,12815.74,Pending,Production Floor
+GR-6024,2024-10-21,PO-3029,S012,Kuehne + Nagel,Air Freight - Express,48,48,0,1593.02,Passed,Quality Control
+GR-6025,2024-10-24,PO-3030,S009,RS Components,Bearing Set 6205,17,19,2,19.61,Passed,Production Floor
+GR-6026,2024-10-21,PO-3031,S004,Sandvik Coromant,Drill Bit Set HSS,35,35,0,53.53,Passed,Production Floor
+GR-6027,2024-10-24,PO-3033,S010,Grainger UK,Safety Glasses Case 12,13,13,0,43.89,Passed,Production Floor
+GR-6028,2024-10-30,PO-3035,S018,Renishaw Calibration,CMM Calibration Service,45,45,0,2710.54,Passed,Production Floor
+GR-6029,2024-10-29,PO-3036,S004,Sandvik Coromant,Carbide End Mill 10mm,37,37,0,46.37,Pending,Quality Control
+GR-6030,2024-10-31,PO-3038,S003,ThyssenKrupp Materials UK,Titanium Ti6Al4V Bar,10,10,0,524.6,Passed,Quality Control
+GR-6031,2024-10-23,PO-3039,S008,BOC Industrial Gases,Argon Cylinder Refill,36,36,0,107.04,Passed,Production Floor
+GR-6032,2024-11-01,PO-3040,S008,BOC Industrial Gases,Nitrogen Bulk Delivery,29,29,0,649.81,Passed,Warehouse Team
+GR-6033,2024-10-31,PO-3042,S021,Cleanaway Environmental,Monthly Waste Collection,17,15,-2,5481.28,Passed,Quality Control
+GR-6034,2024-10-21,PO-3043,S018,Renishaw Calibration,CMM Calibration Service,11,11,0,1204.28,Passed,Warehouse Team
+GR-6035,2024-10-28,PO-3044,S010,Grainger UK,Safety Glasses Case 12,15,15,0,43.64,Passed,Warehouse Team
+GR-6036,2024-10-26,PO-3045,S003,ThyssenKrupp Materials UK,Titanium Ti6Al4V Bar,17,17,0,843.91,Pending,Quality Control
+GR-6037,2024-11-01,PO-3046,S007,Castrol Industrial,Slideway Oil 20L,8,8,0,66.78,Passed,Warehouse Team
+GR-6038,2024-10-29,PO-3047,S003,ThyssenKrupp Materials UK,Titanium Ti6Al4V Bar,11,11,0,846.31,Pending,Quality Control
+GR-6039,2024-11-05,PO-3048,S010,Grainger UK,Nitrile Gloves Box 100,8,8,0,12.69,Failed,Quality Control
+GR-6040,2024-10-27,PO-3051,S019,National Grid Energy,Monthly Energy Supply,49,48,-1,27411.94,Pending,Production Floor
+GR-6041,2024-11-06,PO-3052,S016,Siemens Digital Industries,NX Annual Licence,18,18,0,5225.96,Pending,Production Floor
+GR-6042,2024-11-01,PO-3053,S016,Siemens Digital Industries,NX Annual Licence,31,33,2,5891.84,Passed,Production Floor
+GR-6043,2024-10-29,PO-3054,S006,Heidenhain GmbH,Rotary Encoder Kit,27,27,0,787.65,Passed,Production Floor
+GR-6044,2024-11-01,PO-3055,S025,Acme Packaging Solutions,Corrugated Boxes Pallet,30,30,0,376.42,Failed,Quality Control
+GR-6045,2024-11-01,PO-3056,S017,SAP UK Ltd,SAP S/4HANA Support Q3,43,43,0,26301.78,Passed,Production Floor
+GR-6046,2024-11-08,PO-3057,S007,Castrol Industrial,Slideway Oil 20L,40,40,0,75.26,Passed,Production Floor
+GR-6047,2024-11-01,PO-3058,S007,Castrol Industrial,Slideway Oil 20L,36,36,0,50.24,Passed,Production Floor
+GR-6048,2024-11-05,PO-3059,S004,Sandvik Coromant,Carbide End Mill 10mm,41,41,0,59.35,Passed,Warehouse Team
+GR-6049,2024-11-01,PO-3060,S010,Grainger UK,Safety Glasses Case 12,36,36,0,47.24,Passed,Warehouse Team
+GR-6050,2024-11-04,PO-3061,S015,Marsh Insurance,Annual Premium Instalment,42,42,0,22817.86,Passed,Quality Control
+GR-6051,2024-11-07,PO-3063,S015,Marsh Insurance,Annual Premium Instalment,25,25,0,14477.93,Passed,Production Floor
+GR-6052,2024-11-08,PO-3064,S005,Mitutoyo UK Ltd,Digital Micrometer,18,18,0,311.35,Passed,Quality Control
+GR-6053,2024-11-13,PO-3065,S009,RS Components,Electrical Contactor,19,21,2,81.3,Passed,Quality Control
+GR-6054,2024-11-03,PO-3066,S022,Metalform Engineering,Turning Subcontract,10,10,0,2839.64,Passed,Quality Control
+GR-6055,2024-11-06,PO-3067,S018,Renishaw Calibration,CMM Calibration Service,30,30,0,2692.56,Passed,Production Floor
+GR-6056,2024-11-08,PO-3068,S008,BOC Industrial Gases,Nitrogen Bulk Delivery,15,15,0,632.48,Pending,Quality Control

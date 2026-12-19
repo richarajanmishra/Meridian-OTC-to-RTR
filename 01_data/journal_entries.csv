@@ -1,0 +1,16 @@
+journal_id,journal_date,debit_account,credit_account,amount,description,frequency,posted_by,approved_by,status
+JE-001,2024-10-31,6600,1410,42000.0,Depreciation - October 2024,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-002,2024-10-31,6600,1410,8500.0,Depreciation - Intangibles Oct,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-003,2024-10-31,6000,2110,285000.0,Payroll Accrual - October 2024,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-004,2024-10-31,6100,2110,57000.0,Employee Benefits Accrual - Oct,Monthly,Elena Vasquez,Sarah Chen,Posted
+JE-005,2024-10-31,6200,2100,28500.0,Rent Accrual - Bristol HQ Oct,Monthly,Elena Vasquez,Sarah Chen,Posted
+JE-006,2024-10-31,6300,2100,18200.0,Utilities Accrual - October,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-007,2024-10-31,6400,1300,12500.0,Insurance Prepaid Release - Oct,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-008,2024-10-31,7200,9000,15800.0,FX Revaluation - EUR Receivables,Monthly,Elena Vasquez,Sarah Chen,Posted
+JE-009,2024-10-31,7000,2100,9166.67,Interest Accrual - Long-term Debt Oct,Monthly,Elena Vasquez,Sarah Chen,Posted
+JE-010,2024-10-31,7300,2100,2850.0,Bank Charges Accrual - October,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-011,2024-10-31,5000,1200,38500.0,Raw Material Consumption - Oct,Monthly,Elena Vasquez,Sarah Chen,Posted
+JE-012,2024-10-31,2400,4100,12000.0,Deferred Revenue Release - Oct,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-013,2024-10-31,1120,5000,8500.0,Bad Debt Provision Increase - Oct,Quarterly,Elena Vasquez,Sarah Chen,Posted
+JE-014,2024-10-31,2600,5200,5500.0,Warranty Provision Release - Oct,Monthly,David Okonkwo,Sarah Chen,Posted
+JE-015,2024-10-31,6700,2100,9691.33,IT & Office Supplies Accrual - Oct,Monthly,Elena Vasquez,Sarah Chen,Posted

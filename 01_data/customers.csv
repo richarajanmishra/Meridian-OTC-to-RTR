@@ -1,0 +1,29 @@
+customer_id,customer_name,segment,country,currency,payment_terms,annual_revenue_gbp,account_manager
+C001,Airbus UK Ltd,Aerospace,UK,GBP,Net 45,850000,Priya Sharma
+C002,Rolls-Royce Holdings plc,Aerospace,UK,GBP,Net 60,920000,Priya Sharma
+C003,BAE Systems plc,Aerospace,UK,GBP,Net 45,780000,Priya Sharma
+C004,Jaguar Land Rover Ltd,Automotive,UK,GBP,Net 30,650000,David Okonkwo
+C005,BMW Mini Plant Oxford,Automotive,UK,GBP,Net 30,540000,David Okonkwo
+C006,Honda UK Manufacturing,Automotive,UK,GBP,Net 30,420000,David Okonkwo
+C007,GKN Aerospace,Aerospace,UK,GBP,Net 45,380000,Priya Sharma
+C008,Meggitt plc,Aerospace,UK,GBP,Net 45,290000,Priya Sharma
+C009,Renishaw plc,Industrial,UK,GBP,Net 30,310000,Elena Vasquez
+C010,Siemens Gamesa UK,Industrial,UK,GBP,Net 30,275000,Elena Vasquez
+C011,Spirit AeroSystems UK,Aerospace,UK,GBP,Net 45,340000,Priya Sharma
+C012,Aston Martin Lagonda,Automotive,UK,GBP,Net 30,180000,David Okonkwo
+C013,McLaren Automotive,Automotive,UK,GBP,Net 30,195000,David Okonkwo
+C014,Caterpillar UK,Industrial,UK,GBP,Net 30,220000,Elena Vasquez
+C015,JCB Ltd,Industrial,UK,GBP,Net 30,260000,Elena Vasquez
+C016,Airbus SE Hamburg,Aerospace,Germany,EUR,Net 60,480000,Priya Sharma
+C017,Safran SA,Aerospace,France,EUR,Net 60,410000,Priya Sharma
+C018,Volkswagen AG,Automotive,Germany,EUR,Net 45,520000,David Okonkwo
+C019,Stellantis NV,Automotive,Netherlands,EUR,Net 45,350000,David Okonkwo
+C020,Leonardo SpA,Aerospace,Italy,EUR,Net 60,290000,Priya Sharma
+C021,Thales Group,Aerospace,France,EUR,Net 60,310000,Priya Sharma
+C022,Renault Group,Automotive,France,EUR,Net 45,280000,David Okonkwo
+C023,Bosch GmbH,Industrial,Germany,EUR,Net 45,340000,Elena Vasquez
+C024,SKF AB,Industrial,Sweden,SEK,Net 30,190000,Elena Vasquez
+C025,Fiat Industrial,Automotive,Italy,EUR,Net 45,225000,David Okonkwo
+C026,Boeing Company,Aerospace,USA,USD,Net 60,680000,Priya Sharma
+C027,Tata Motors Ltd,Automotive,India,USD,Net 45,320000,David Okonkwo
+C028,Mitsubishi Heavy Industries,Industrial,Japan,USD,Net 60,250000,Elena Vasquez

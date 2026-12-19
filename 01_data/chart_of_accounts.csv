@@ -1,0 +1,56 @@
+account_code,account_name,account_type,sub_type,statement
+1000,Cash at Bank - Barclays,Asset,Current Asset,Balance Sheet
+1010,Cash at Bank - HSBC,Asset,Current Asset,Balance Sheet
+1020,Petty Cash,Asset,Current Asset,Balance Sheet
+1100,Accounts Receivable - Trade,Asset,Current Asset,Balance Sheet
+1110,Accounts Receivable - Intercompany,Asset,Current Asset,Balance Sheet
+1120,Allowance for Doubtful Debts,Asset,Current Asset,Balance Sheet
+1200,Inventory - Raw Materials,Asset,Current Asset,Balance Sheet
+1210,Inventory - Work in Progress,Asset,Current Asset,Balance Sheet
+1220,Inventory - Finished Goods,Asset,Current Asset,Balance Sheet
+1300,Prepaid Expenses,Asset,Current Asset,Balance Sheet
+1310,VAT Receivable,Asset,Current Asset,Balance Sheet
+1400,Property Plant & Equipment,Asset,Non-Current Asset,Balance Sheet
+1410,Accumulated Depreciation,Asset,Non-Current Asset,Balance Sheet
+1500,Intangible Assets,Asset,Non-Current Asset,Balance Sheet
+2000,Accounts Payable - Trade,Liability,Current Liability,Balance Sheet
+2010,Accounts Payable - Intercompany,Liability,Current Liability,Balance Sheet
+2100,Accrued Expenses,Liability,Current Liability,Balance Sheet
+2110,Accrued Payroll,Liability,Current Liability,Balance Sheet
+2200,VAT Payable,Liability,Current Liability,Balance Sheet
+2300,Short-term Borrowings,Liability,Current Liability,Balance Sheet
+2400,Deferred Revenue,Liability,Current Liability,Balance Sheet
+2500,Long-term Debt,Liability,Non-Current Liability,Balance Sheet
+2600,Provision for Warranties,Liability,Non-Current Liability,Balance Sheet
+3000,Share Capital,Equity,Equity,Balance Sheet
+3100,Retained Earnings,Equity,Equity,Balance Sheet
+3200,Other Reserves,Equity,Equity,Balance Sheet
+4000,Revenue - Aerospace,Revenue,Operating Revenue,Income Statement
+4010,Revenue - Automotive,Revenue,Operating Revenue,Income Statement
+4020,Revenue - Industrial,Revenue,Operating Revenue,Income Statement
+4100,Revenue - Service & Maintenance,Revenue,Operating Revenue,Income Statement
+4200,Early Payment Discounts Received,Revenue,Other Income,Income Statement
+4900,Sales Returns & Allowances,Revenue,Contra Revenue,Income Statement
+5000,Cost of Goods Sold - Materials,Expense,COGS,Income Statement
+5100,Cost of Goods Sold - Labour,Expense,COGS,Income Statement
+5200,Cost of Goods Sold - Overhead,Expense,COGS,Income Statement
+5300,Freight & Shipping,Expense,COGS,Income Statement
+6000,Salaries & Wages,Expense,Operating Expense,Income Statement
+6100,Employee Benefits,Expense,Operating Expense,Income Statement
+6200,Rent & Rates,Expense,Operating Expense,Income Statement
+6300,Utilities,Expense,Operating Expense,Income Statement
+6400,Insurance,Expense,Operating Expense,Income Statement
+6500,Professional Fees,Expense,Operating Expense,Income Statement
+6600,Depreciation Expense,Expense,Operating Expense,Income Statement
+6700,Office Supplies & IT,Expense,Operating Expense,Income Statement
+6800,Travel & Entertainment,Expense,Operating Expense,Income Statement
+6900,Marketing & Advertising,Expense,Operating Expense,Income Statement
+7000,Interest Expense,Expense,Finance Cost,Income Statement
+7100,Interest Income,Revenue,Finance Income,Income Statement
+7200,Foreign Exchange Gains/Losses,Expense,Finance Cost,Income Statement
+7300,Bank Charges,Expense,Finance Cost,Income Statement
+8000,Corporation Tax,Expense,Tax,Income Statement
+9000,Suspense Account,Asset,Control,Balance Sheet
+9100,Intercompany Control,Asset,Control,Balance Sheet
+9200,Cash Clearing,Asset,Control,Balance Sheet
+9300,GR/IR Clearing,Asset,Control,Balance Sheet

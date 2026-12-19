@@ -1,0 +1,69 @@
+po_id,po_date,supplier_id,supplier_name,category,item_description,quantity_ordered,unit_price,net_amount,vat_amount,gross_amount,currency,status,payment_terms,discount_terms,approved_by
+PO-3001,2024-10-01,S025,Acme Packaging Solutions,Packaging Materials,Corrugated Boxes Pallet,49,522.71,25612.79,5122.56,30735.35,GBP,Invoiced,Net 30,None,David Okonkwo
+PO-3002,2024-10-01,S010,Grainger UK,MRO & Safety,Nitrile Gloves Box 100,27,13.38,361.26,72.25,433.51,GBP,Closed,Net 30,None,Sarah Chen
+PO-3003,2024-10-01,S008,BOC Industrial Gases,Industrial Gases,Nitrogen Bulk Delivery,15,440.07,6601.05,1320.21,7921.26,GBP,Invoiced,Net 30,None,David Okonkwo
+PO-3004,2024-10-02,S022,Metalform Engineering,Subcontract Machining,Turning Subcontract,47,1995.13,93771.11,18754.22,112525.33,GBP,Invoiced,Net 30,2/10 Net 30,James Whitfield
+PO-3005,2024-10-02,S020,Bristol Water,Water Supply,Monthly Water Supply,26,3683.79,95778.54,19155.71,114934.25,GBP,Closed,Net 15,None,James Whitfield
+PO-3006,2024-10-02,S021,Cleanaway Environmental,Waste Management,Monthly Waste Collection,9,6100.55,54904.95,10980.99,65885.94,GBP,Goods Received,Net 30,None,David Okonkwo
+PO-3007,2024-10-03,S011,DHL Supply Chain UK,Logistics & Freight,UK Next Day Delivery,30,79.32,2379.6,475.92,2855.52,GBP,Closed,Net 15,None,David Okonkwo
+PO-3008,2024-10-03,S009,RS Components,MRO & Electrical,Bearing Set 6205,17,31.7,538.9,107.78,646.68,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3009,2024-10-03,S018,Renishaw Calibration,Calibration Services,CMM Calibration Service,23,1558.76,35851.48,7170.3,43021.78,GBP,Approved,Net 30,None,Sarah Chen
+PO-3010,2024-10-04,S025,Acme Packaging Solutions,Packaging Materials,Corrugated Boxes Pallet,16,409.81,6556.96,1311.39,7868.35,GBP,Approved,Net 30,None,James Whitfield
+PO-3011,2024-10-04,S008,BOC Industrial Gases,Industrial Gases,Argon Cylinder Refill,31,101.82,3156.42,631.28,3787.7,GBP,Invoiced,Net 30,None,James Whitfield
+PO-3012,2024-10-07,S023,Precision Coatings Ltd,Surface Treatment,Chrome Plating Batch,50,2048.46,102423.0,20484.6,122907.6,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3013,2024-10-07,S023,Precision Coatings Ltd,Surface Treatment,Anodising Batch,50,1956.06,97803.0,19560.6,117363.6,GBP,Cancelled,Net 30,None,James Whitfield
+PO-3014,2024-10-07,S019,National Grid Energy,Energy Supply,Monthly Energy Supply,20,26061.15,521223.0,104244.6,625467.6,GBP,Closed,Net 15,None,David Okonkwo
+PO-3015,2024-10-08,S023,Precision Coatings Ltd,Surface Treatment,Anodising Batch,5,1649.33,8246.65,1649.33,9895.98,GBP,Closed,Net 30,None,James Whitfield
+PO-3016,2024-10-08,S004,Sandvik Coromant,Tooling & Consumables,Drill Bit Set HSS,50,34.05,1702.5,0.0,1702.5,SEK,Closed,Net 30,None,James Whitfield
+PO-3017,2024-10-08,S019,National Grid Energy,Energy Supply,Monthly Energy Supply,23,25458.43,585543.89,117108.78,702652.67,GBP,Closed,Net 15,None,James Whitfield
+PO-3018,2024-10-09,S021,Cleanaway Environmental,Waste Management,Monthly Waste Collection,1,6048.73,6048.73,1209.75,7258.48,GBP,Closed,Net 30,None,James Whitfield
+PO-3019,2024-10-09,S014,Deloitte LLP,Tax Advisory,Tax Compliance Review,41,11295.24,463104.84,92620.97,555725.81,GBP,Invoiced,Net 30,None,James Whitfield
+PO-3020,2024-10-09,S014,Deloitte LLP,Tax Advisory,Tax Compliance Review,47,8891.35,417893.45,83578.69,501472.14,GBP,Closed,Net 30,None,Sarah Chen
+PO-3021,2024-10-09,S018,Renishaw Calibration,Calibration Services,CMM Calibration Service,30,1896.92,56907.6,11381.52,68289.12,GBP,Closed,Net 30,None,David Okonkwo
+PO-3022,2024-10-10,S008,BOC Industrial Gases,Industrial Gases,Argon Cylinder Refill,18,113.49,2042.82,408.56,2451.38,GBP,Goods Received,Net 30,None,David Okonkwo
+PO-3023,2024-10-10,S019,National Grid Energy,Energy Supply,Monthly Energy Supply,22,18401.8,404839.6,80967.92,485807.52,GBP,Closed,Net 15,None,James Whitfield
+PO-3024,2024-10-10,S016,Siemens Digital Industries,CAD/CAM Software,NX Annual Licence,23,7691.33,176900.59,0.0,176900.59,EUR,Invoiced,Net 45,None,Sarah Chen
+PO-3025,2024-10-11,S009,RS Components,MRO & Electrical,Electrical Contactor,34,92.4,3141.6,628.32,3769.92,GBP,Approved,Net 30,None,Sarah Chen
+PO-3026,2024-10-11,S014,Deloitte LLP,Tax Advisory,Tax Compliance Review,36,10428.07,375410.52,75082.1,450492.62,GBP,Closed,Net 30,None,Sarah Chen
+PO-3027,2024-10-11,S023,Precision Coatings Ltd,Surface Treatment,Chrome Plating Batch,29,3023.75,87688.75,17537.75,105226.5,GBP,Approved,Net 30,None,James Whitfield
+PO-3028,2024-10-11,S013,BDO LLP,Audit & Advisory,Quarterly Audit Service,20,12815.74,256314.8,51262.96,307577.76,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3029,2024-10-14,S012,Kuehne + Nagel,International Freight,Air Freight - Express,48,1593.02,76464.96,0.0,76464.96,EUR,Invoiced,Net 30,None,David Okonkwo
+PO-3030,2024-10-14,S009,RS Components,MRO & Electrical,Bearing Set 6205,17,19.61,333.37,66.67,400.04,GBP,Closed,Net 30,None,David Okonkwo
+PO-3031,2024-10-14,S004,Sandvik Coromant,Tooling & Consumables,Drill Bit Set HSS,35,53.53,1873.55,0.0,1873.55,SEK,Closed,Net 30,None,James Whitfield
+PO-3032,2024-10-14,S007,Castrol Industrial,Lubricants & Coolants,Slideway Oil 20L,18,73.98,1331.64,266.33,1597.97,GBP,Cancelled,Net 30,2/10 Net 30,Sarah Chen
+PO-3033,2024-10-15,S010,Grainger UK,MRO & Safety,Safety Glasses Case 12,13,43.89,570.57,114.11,684.68,GBP,Invoiced,Net 30,None,David Okonkwo
+PO-3034,2024-10-15,S001,Sheffield Steel Corp,Raw Materials - Steel,Tool Steel D2 Round,35,201.52,7053.2,1410.64,8463.84,GBP,Approved,Net 30,2/10 Net 30,James Whitfield
+PO-3035,2024-10-15,S018,Renishaw Calibration,Calibration Services,CMM Calibration Service,45,2710.54,121974.3,24394.86,146369.16,GBP,Invoiced,Net 30,None,David Okonkwo
+PO-3036,2024-10-15,S004,Sandvik Coromant,Tooling & Consumables,Carbide End Mill 10mm,37,46.37,1715.69,0.0,1715.69,SEK,Invoiced,Net 30,None,David Okonkwo
+PO-3037,2024-10-16,S002,Birmingham Metals Ltd,Raw Materials - Aluminium,Aluminium 7075 Bar,31,106.98,3316.38,663.28,3979.66,GBP,Approved,Net 30,2/10 Net 30,David Okonkwo
+PO-3038,2024-10-16,S003,ThyssenKrupp Materials UK,Raw Materials - Specialty Alloys,Titanium Ti6Al4V Bar,10,524.6,5246.0,0.0,5246.0,EUR,Invoiced,Net 45,1.5/15 Net 45,David Okonkwo
+PO-3039,2024-10-17,S008,BOC Industrial Gases,Industrial Gases,Argon Cylinder Refill,36,107.04,3853.44,770.69,4624.13,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3040,2024-10-17,S008,BOC Industrial Gases,Industrial Gases,Nitrogen Bulk Delivery,29,649.81,18844.49,3768.9,22613.39,GBP,Goods Received,Net 30,None,Sarah Chen
+PO-3041,2024-10-18,S010,Grainger UK,MRO & Safety,Safety Glasses Case 12,40,63.8,2552.0,510.4,3062.4,GBP,Approved,Net 30,None,James Whitfield
+PO-3042,2024-10-18,S021,Cleanaway Environmental,Waste Management,Monthly Waste Collection,17,5481.28,93181.76,18636.35,111818.11,GBP,Goods Received,Net 30,None,James Whitfield
+PO-3043,2024-10-18,S018,Renishaw Calibration,Calibration Services,CMM Calibration Service,11,1204.28,13247.08,2649.42,15896.5,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3044,2024-10-21,S010,Grainger UK,MRO & Safety,Safety Glasses Case 12,15,43.64,654.6,130.92,785.52,GBP,Goods Received,Net 30,None,David Okonkwo
+PO-3045,2024-10-21,S003,ThyssenKrupp Materials UK,Raw Materials - Specialty Alloys,Titanium Ti6Al4V Bar,17,843.91,14346.47,0.0,14346.47,EUR,Invoiced,Net 45,1.5/15 Net 45,Sarah Chen
+PO-3046,2024-10-21,S007,Castrol Industrial,Lubricants & Coolants,Slideway Oil 20L,8,66.78,534.24,106.85,641.09,GBP,Invoiced,Net 30,2/10 Net 30,David Okonkwo
+PO-3047,2024-10-22,S003,ThyssenKrupp Materials UK,Raw Materials - Specialty Alloys,Titanium Ti6Al4V Bar,11,846.31,9309.41,0.0,9309.41,EUR,Invoiced,Net 45,1.5/15 Net 45,Sarah Chen
+PO-3048,2024-10-22,S010,Grainger UK,MRO & Safety,Nitrile Gloves Box 100,8,12.69,101.52,20.3,121.82,GBP,Invoiced,Net 30,None,David Okonkwo
+PO-3049,2024-10-23,S017,SAP UK Ltd,ERP Licensing & Support,SAP S/4HANA Support Q3,29,16045.74,465326.46,93065.29,558391.75,GBP,Approved,Net 30,None,David Okonkwo
+PO-3050,2024-10-23,S024,Elite Tool & Die,Tooling Manufacture,Jig & Fixture,39,3501.47,136557.33,27311.47,163868.8,GBP,Approved,Net 30,1.5/10 Net 30,Sarah Chen
+PO-3051,2024-10-23,S019,National Grid Energy,Energy Supply,Monthly Energy Supply,49,27411.94,1343185.06,268637.01,1611822.07,GBP,Goods Received,Net 15,None,James Whitfield
+PO-3052,2024-10-24,S016,Siemens Digital Industries,CAD/CAM Software,NX Annual Licence,18,5225.96,94067.28,0.0,94067.28,EUR,Invoiced,Net 45,None,Sarah Chen
+PO-3053,2024-10-24,S016,Siemens Digital Industries,CAD/CAM Software,NX Annual Licence,31,5891.84,182647.04,0.0,182647.04,EUR,Invoiced,Net 45,None,Sarah Chen
+PO-3054,2024-10-25,S006,Heidenhain GmbH,CNC Controls & Encoders,Rotary Encoder Kit,27,787.65,21266.55,0.0,21266.55,EUR,Goods Received,Net 45,1/10 Net 45,David Okonkwo
+PO-3055,2024-10-25,S025,Acme Packaging Solutions,Packaging Materials,Corrugated Boxes Pallet,30,376.42,11292.6,2258.52,13551.12,GBP,Goods Received,Net 30,None,James Whitfield
+PO-3056,2024-10-28,S017,SAP UK Ltd,ERP Licensing & Support,SAP S/4HANA Support Q3,43,26301.78,1130976.54,226195.31,1357171.85,GBP,Invoiced,Net 30,None,James Whitfield
+PO-3057,2024-10-28,S007,Castrol Industrial,Lubricants & Coolants,Slideway Oil 20L,40,75.26,3010.4,602.08,3612.48,GBP,Invoiced,Net 30,2/10 Net 30,James Whitfield
+PO-3058,2024-10-28,S007,Castrol Industrial,Lubricants & Coolants,Slideway Oil 20L,36,50.24,1808.64,361.73,2170.37,GBP,Goods Received,Net 30,2/10 Net 30,Sarah Chen
+PO-3059,2024-10-29,S004,Sandvik Coromant,Tooling & Consumables,Carbide End Mill 10mm,41,59.35,2433.35,0.0,2433.35,SEK,Goods Received,Net 30,None,James Whitfield
+PO-3060,2024-10-29,S010,Grainger UK,MRO & Safety,Safety Glasses Case 12,36,47.24,1700.64,340.13,2040.77,GBP,Goods Received,Net 30,None,James Whitfield
+PO-3061,2024-10-29,S015,Marsh Insurance,Insurance Services,Annual Premium Instalment,42,22817.86,958350.12,191670.02,1150020.14,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3062,2024-10-30,S017,SAP UK Ltd,ERP Licensing & Support,SAP S/4HANA Support Q3,27,25851.41,697988.07,139597.61,837585.68,GBP,Cancelled,Net 30,None,James Whitfield
+PO-3063,2024-10-30,S015,Marsh Insurance,Insurance Services,Annual Premium Instalment,25,14477.93,361948.25,72389.65,434337.9,GBP,Invoiced,Net 30,None,Sarah Chen
+PO-3064,2024-10-30,S005,Mitutoyo UK Ltd,Quality & Inspection Equipment,Digital Micrometer,18,311.35,5604.3,1120.86,6725.16,GBP,Closed,Net 30,None,David Okonkwo
+PO-3065,2024-10-31,S009,RS Components,MRO & Electrical,Electrical Contactor,19,81.3,1544.7,308.94,1853.64,GBP,Closed,Net 30,None,Sarah Chen
+PO-3066,2024-10-31,S022,Metalform Engineering,Subcontract Machining,Turning Subcontract,10,2839.64,28396.4,5679.28,34075.68,GBP,Invoiced,Net 30,2/10 Net 30,David Okonkwo
+PO-3067,2024-10-31,S018,Renishaw Calibration,Calibration Services,CMM Calibration Service,30,2692.56,80776.8,16155.36,96932.16,GBP,Closed,Net 30,None,Sarah Chen
+PO-3068,2024-10-31,S008,BOC Industrial Gases,Industrial Gases,Nitrogen Bulk Delivery,15,632.48,9487.2,1897.44,11384.64,GBP,Invoiced,Net 30,None,David Okonkwo

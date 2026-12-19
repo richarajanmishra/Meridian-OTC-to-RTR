@@ -1,0 +1,26 @@
+supplier_id,supplier_name,category,country,currency,payment_terms,discount_terms,tier
+S001,Sheffield Steel Corp,Raw Materials - Steel,UK,GBP,Net 30,2/10 Net 30,Preferred
+S002,Birmingham Metals Ltd,Raw Materials - Aluminium,UK,GBP,Net 30,2/10 Net 30,Preferred
+S003,ThyssenKrupp Materials UK,Raw Materials - Specialty Alloys,Germany,EUR,Net 45,1.5/15 Net 45,Strategic
+S004,Sandvik Coromant,Tooling & Consumables,Sweden,SEK,Net 30,None,Preferred
+S005,Mitutoyo UK Ltd,Quality & Inspection Equipment,UK,GBP,Net 30,None,Standard
+S006,Heidenhain GmbH,CNC Controls & Encoders,Germany,EUR,Net 45,1/10 Net 45,Strategic
+S007,Castrol Industrial,Lubricants & Coolants,UK,GBP,Net 30,2/10 Net 30,Preferred
+S008,BOC Industrial Gases,Industrial Gases,UK,GBP,Net 30,None,Standard
+S009,RS Components,MRO & Electrical,UK,GBP,Net 30,None,Standard
+S010,Grainger UK,MRO & Safety,UK,GBP,Net 30,None,Standard
+S011,DHL Supply Chain UK,Logistics & Freight,UK,GBP,Net 15,None,Preferred
+S012,Kuehne + Nagel,International Freight,Switzerland,EUR,Net 30,None,Standard
+S013,BDO LLP,Audit & Advisory,UK,GBP,Net 30,None,Standard
+S014,Deloitte LLP,Tax Advisory,UK,GBP,Net 30,None,Standard
+S015,Marsh Insurance,Insurance Services,UK,GBP,Net 30,None,Standard
+S016,Siemens Digital Industries,CAD/CAM Software,Germany,EUR,Net 45,None,Strategic
+S017,SAP UK Ltd,ERP Licensing & Support,UK,GBP,Net 30,None,Strategic
+S018,Renishaw Calibration,Calibration Services,UK,GBP,Net 30,None,Standard
+S019,National Grid Energy,Energy Supply,UK,GBP,Net 15,None,Standard
+S020,Bristol Water,Water Supply,UK,GBP,Net 15,None,Standard
+S021,Cleanaway Environmental,Waste Management,UK,GBP,Net 30,None,Standard
+S022,Metalform Engineering,Subcontract Machining,UK,GBP,Net 30,2/10 Net 30,Preferred
+S023,Precision Coatings Ltd,Surface Treatment,UK,GBP,Net 30,None,Standard
+S024,Elite Tool & Die,Tooling Manufacture,UK,GBP,Net 30,1.5/10 Net 30,Preferred
+S025,Acme Packaging Solutions,Packaging Materials,UK,GBP,Net 30,None,Standard
